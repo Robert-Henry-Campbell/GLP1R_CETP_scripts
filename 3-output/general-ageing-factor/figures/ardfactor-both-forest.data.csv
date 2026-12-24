@@ -1,0 +1,7 @@
+"exposure","outcome","id.exposure","id.outcome","samplesize","SNP","b","se","p","up","lo","tot"
+"GLP1R expression (eQTLGen)","general factor for age-related disease","expression","ardfactor",,"rs9283907",-0.221126991339134,0.0984212786583605,0.0246566692612003,-0.0282212851687475,-0.414032697509521,0.01
+"GLP1R expression (eQTLGen)","general factor for age-related disease","expression","ardfactor",,"rs1018437",-0.181492473834398,0.107757182918826,0.0921289924587178,0.0297116046865,-0.392696552355296,0.01
+"GLP1R expression (eQTLGen)","general factor for age-related disease","expression","ardfactor",,"rs10305420",-0.524341680887836,0.12708558223458,3.69296845095463e-05,-0.275253939708059,-0.773429422067612,0.01
+"GLP1R expression (eQTLGen)","general factor for age-related disease","expression","ardfactor",,"All - IVW",-0.282258895508419,0.0986315390511396,0.00421307892073969,-0.088941078968185,-0.475576712048652,1
+"GLP1R expression (eQTLGen)","general factor for age-related disease","expression","ardfactor",,"",,0.482640018503889,0.914273559719155,,,1
+"GLP1R expression (eQTLGen)","general factor for age-related disease","expression","ardfactor",,"All - MR Egger",0.0653874165074858,0.482640018503889,0.914273559719155,1.01136185277511,-0.880587019760137,1

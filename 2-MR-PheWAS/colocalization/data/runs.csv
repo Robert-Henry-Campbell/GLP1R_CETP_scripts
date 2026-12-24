@@ -1,0 +1,6 @@
+run,sex,run_id,exposure,n_exposure,outcome_gwas,effect_scale,min_checks
+glp1r-expression,both,00000__25626,GLP1R expression (eQTLGen),12201,Pan-UKB,log odds,6
+glp1r-expression,female,00000__25626,GLP1R expression (eQTLGen),12201,Neale lab,risk difference,6
+glp1r-expression,male,00000__25626,GLP1R expression (eQTLGen),12201,Neale lab,risk difference,6
+glp1r-bmi-path,both,00000__70314,GLP1R (BMI path),484680,Pan-UKB,log odds,5
+cetp,both,00000__fc802,CETP,5707,Pan-UKB,log odds,5

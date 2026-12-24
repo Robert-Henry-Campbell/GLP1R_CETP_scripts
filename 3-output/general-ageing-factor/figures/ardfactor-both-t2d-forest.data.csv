@@ -1,0 +1,7 @@
+"exposure","outcome","id.exposure","id.outcome","samplesize","SNP","b","se","p","up","lo","tot"
+"GLP1R (T2D-scaled)","general factor for age-related disease","T2D","ardfactor",,"rs10305420",-0.887021271254169,0.214988849486309,3.69296845095463e-05,-0.465643126261002,-1.30839941624734,0.01
+"GLP1R (T2D-scaled)","general factor for age-related disease","T2D","ardfactor",,"rs75151020",-1.13527371219395,0.293573559706085,0.00011014434812978,-0.559869535170019,-1.71067788921787,0.01
+"GLP1R (T2D-scaled)","general factor for age-related disease","T2D","ardfactor",,"rs2268647",-0.630463666686971,0.312522887151131,0.0436604626452693,-0.0179188078707538,-1.24300852550319,0.01
+"GLP1R (T2D-scaled)","general factor for age-related disease","T2D","ardfactor",,"All - IVW",-0.89285609478719,0.151659798248695,3.92722311819946e-09,-0.595602890219747,-1.19010929935463,1
+"GLP1R (T2D-scaled)","general factor for age-related disease","T2D","ardfactor",,"",,0.615517682094341,0.237928531554583,,,1
+"GLP1R (T2D-scaled)","general factor for age-related disease","T2D","ardfactor",,"All - MR Egger",-1.56952186363928,0.615517682094341,0.237928531554583,-0.36310720673437,-2.77593652054419,1

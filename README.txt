@@ -32,3 +32,11 @@ To run the sex-specific MR-PheWAS analyses, you will need:
 2. an openGWAS API token (https://api.opengwas.io/api/)
 3. approximately 800gb of available space for downloaded files and results. Please allow several days for the download of the NEALE lab GWAS summary statistics. 
 
+To run the colocalization of the MR-PheWAS and the MR of GLP1R on the general genetic factor for age-related disease:
+
+R:
+###
+source("2-MR-PheWAS/run_colocalization_and_ageing_factor.R")
+###
+
+This needs no token and downloads only R packages. The data taken from the MR-PheWAS runs and the GWAS files are in the data folders of 2-MR-PheWAS/colocalization and 2-MR-PheWAS/general-ageing-factor; the scripts named 0_ show how they were extracted. Tables, figures with their legends and plotted values, methods.md and results.md are in /3-output/colocalization and /3-output/general-ageing-factor. A colocalization test passes if H4 > H3.

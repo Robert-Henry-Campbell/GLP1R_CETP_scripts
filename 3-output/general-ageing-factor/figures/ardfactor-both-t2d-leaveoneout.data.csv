@@ -1,0 +1,6 @@
+"exposure","outcome","id.exposure","id.outcome","samplesize","SNP","b","se","p","up","lo","tot"
+"GLP1R (T2D-scaled)","general factor for age-related disease","T2D","ardfactor",,"rs10305420",-0.898635931967964,0.251912067146986,0.000360733015803702,-0.404888280359872,-1.39238358357606,0.01
+"GLP1R (T2D-scaled)","general factor for age-related disease","T2D","ardfactor",,"rs75151020",-0.804610523349177,0.177125589851886,5.55648932142813e-06,-0.45744436723948,-1.15177667945887,0.01
+"GLP1R (T2D-scaled)","general factor for age-related disease","T2D","ardfactor",,"rs2268647",-0.973681316708253,0.173452127629041,1.98223068103085e-08,-0.633715146555332,-1.31364748686117,0.01
+"GLP1R (T2D-scaled)","general factor for age-related disease","T2D","ardfactor",,"",,0.151659798248695,3.92722311819946e-09,,,1
+"GLP1R (T2D-scaled)","general factor for age-related disease","T2D","ardfactor",,"All",-0.89285609478719,0.151659798248695,3.92722311819946e-09,-0.595602890219747,-1.19010929935463,1

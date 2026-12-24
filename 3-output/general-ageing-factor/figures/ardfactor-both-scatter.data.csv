@@ -1,0 +1,4 @@
+"SNP","effect_allele.exposure","other_allele.exposure","effect_allele.outcome","other_allele.outcome","beta.exposure","se.exposure","pval.exposure","beta.outcome","se.outcome","pval.outcome","exposure","outcome","id.exposure","id.outcome","samplesize.outcome","mr_keep"
+"rs9283907","A","G","A","G",0.0963107091828453,0.0109590939194426,1.5225e-18,-0.0212968973553409,0.00947902314626914,0.0246566692612002,"GLP1R expression (eQTLGen)","general factor for age-related disease","expression","ardfactor",,TRUE
+"rs1018437","C","T","C","T",0.06202255042383,0.00844108366207521,2.015e-13,-0.0112566261099396,0.00668337531111273,0.0921289924587171,"GLP1R expression (eQTLGen)","general factor for age-related disease","expression","ardfactor",,TRUE
+"rs10305420","T","C","T","C",0.054133939213208,0.0085040041493014,1.9453e-10,-0.0283846806801334,0.0068796431835619,3.69296845095455e-05,"GLP1R expression (eQTLGen)","general factor for age-related disease","expression","ardfactor",,TRUE
