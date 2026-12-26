@@ -43,7 +43,6 @@ finish <- function(name, data, legend, paper_data = paste0(name, "__data.csv")) 
 outcome <- "general factor for age-related disease"
 factor_name <- "the general genetic factor for age-related disease"
 population <- "the both-sex population of FinnGen, the Million Veteran Program and All of Us"
-one_missing <- "One instrument (rs114977861) is not shown as it was not available in the outcome GWAS."
 no_ticks <- theme(axis.ticks.y = element_line(colour = NA))
 
 ####forest, leave-one-out and scatter plots
@@ -79,12 +78,12 @@ for (i in seq_len(nrow(sets))) {
   p <- mr_forest_plot(single)[[1]] + no_ticks + labs(x = sprintf("MR effect size for\n'%s' on\n'%s'", s$exposure, outcome))
   name <- paste0(s$file, "-forest")
   save_plot(p, name, 89, 80, 500)
-  finish(name, p$data, paste(c(sprintf(paste(
+  finish(name, p$data, sprintf(paste(
     "Forest plot of proxied %1$s on %2$s. Black rows show the single-instrument Wald ratio estimate for the effect of %1$s",
     "on the general factor in %3$s. Red rows show the meta-analyzed estimate of this effect using the inverse variance",
     "weighted (IVW) method or the MR Egger method. The X axis shows the estimated effect size in SD of the general factor",
     "%4$s. Dots indicate point estimates, and wings indicate confidence intervals (1.96 standard errors to each side) of",
-    "these point estimates."), proxied, factor_name, population, per_unit), if (expression_set) one_missing), collapse = " "))
+    "these point estimates."), proxied, factor_name, population, per_unit))
 
   loo <- mr_leaveoneout(h)
   stopifnot(abs(loo$b[loo$SNP == "All"] - ivw) < 1e-12)
@@ -92,25 +91,25 @@ for (i in seq_len(nrow(sets))) {
     labs(x = sprintf("MR leave-one-out sensitivity analysis for\n'%s' on\n'%s'", s$exposure, outcome))
   name <- paste0(s$file, "-leaveoneout")
   save_plot(p, name, 89, 80, 500)
-  finish(name, p$data, paste(c(sprintf(paste(
+  finish(name, p$data, sprintf(paste(
     "Leave-one-out (LOO) plot of proxied %1$s on %2$s. Black rows show the inverse variance weighted (IVW) estimate for the",
     "effect of %1$s on the general factor in %3$s, each with the named genetic instrument removed. The red row ('All') shows",
     "the IVW estimate with no instruments removed. The X-axis shows the estimated effect size in SD of the general factor",
     "%4$s. Dots indicate point estimates, and wings indicate confidence intervals (1.96 standard errors to each side) of",
-    "these point estimates."), proxied, factor_name, population, per_unit), if (expression_set) one_missing), collapse = " "))
+    "these point estimates."), proxied, factor_name, population, per_unit))
 
   m <- data.frame(id.exposure = s$set, id.outcome = "ardfactor", method = e$method, b = e$beta)
   p <- mr_scatter_plot(m, h)[[1]] + labs(y = "SNP effect on general factor") + theme(text = element_text(size = 10))
   name <- paste0(s$file, "-scatter")
   save_plot(p, name, 92, 100, 500)
-  finish(name, p$data, paste(c(sprintf(paste(
+  finish(name, p$data, sprintf(paste(
     "Scatter and slope plot of proxied %1$s on %2$s under four MR estimators. Black dots show individual SNP associations,",
     "with the effect on the exposure on the X-axis and the effect on the outcome on the Y-axis. Grey horizontal and",
     "vertical bars through each dot show the standard error of that SNP's association with the exposure and the outcome,",
     "respectively. The X-axis units are %4$s, and the Y-axis units are standard deviation of the general factor in %3$s.",
     "The four colored lines show the estimated linear effect of a unit increase in the exposure on the outcome under",
     "inverse-variance weighted (IVW), MR-Egger, weighted median, and weighted mode estimation."),
-    proxied, factor_name, population, x_units), if (expression_set) one_missing), collapse = " "))
+    proxied, factor_name, population, x_units))
 }
 
 ####locus plot, as coloc_stacked_plot() of ardmr
@@ -136,14 +135,14 @@ aligned <- with(d, data.frame(chr = 6, pos, snp_rs = SNP, ea_exp = assessed_alle
                               se_out = se_factor, pval_out = p_factor, instrument))
 name <- "ardfactor-both-stacked-manhattan"
 save_plot(p, name, 130, 110, 400)
-finish(name, aligned, paste(sprintf(paste(
+finish(name, aligned, sprintf(paste(
   "Stacked Manhattan plot for GLP1R gene expression and %1$s in %2$s. The top panel shows p-values for genetic associations",
   "with the GLP1R gene expression exposure phenotype (SD units). The bottom panel shows p-values for genetic associations",
   "with the general factor outcome phenotype (SD units). Both panels report association p-values in the GLP1R locus, with",
   "the X-axis representing genomic coordinates. Each dot represents an allele within the locus. The Y-Axis represents the",
   "strength of association with the relevant phenotype measured in negative log10 probability. Orange diamonds denote the",
   "variants selected as genetic instruments for the Mendelian randomization analysis. These variants are the same in both",
-  "panels, allowing for a vertical comparison across traits."), factor_name, population), one_missing),
+  "panels, allowing for a vertical comparison across traits."), factor_name, population),
   "ardfactor-both-coloc_aligned_data.csv")
 
 ####colocalization sensitivity plot

@@ -13,21 +13,25 @@ per_allele <- function(z, n, frequency) {
   data.frame(beta = z * se, se = se)
 }
 
-#eQTLGen statistics of GLP1R expression as per-allele effects of the assessed allele, with 1000 Genomes European
-#frequencies; variants that are in both
+#eQTLGen statistics of GLP1R expression as per-allele effects of the assessed allele, with eQTLGen's allele frequencies;
+#variants that are in both eQTLGen and 1000 Genomes and have a frequency in eQTLGen
 read_expression <- function() {
   x <- merge(read.csv(file.path(data_dir, "eqtlgen_glp1r.csv.gz")), read.csv(file.path(data_dir, "1000g_eur.csv.gz")),
              by = c("SNP", "pos"))
-  x$frequency <- ifelse(x$assessed_allele == x$a1, x$frequency_a1, 1 - x$frequency_a1)
+  f <- read.delim(gzfile("2-MR-PheWAS/glp1r-expression/data/eqtlgen_allele_frequencies.tsv.gz"))
+  x <- merge(x, f[!is.na(f$AlleleB_all), c("SNP", "hg19_pos", "AlleleA", "AlleleB", "AlleleB_all")], by = "SNP")
+  stopifnot(x$pos == x$hg19_pos, x$assessed_allele == x$AlleleB | x$assessed_allele == x$AlleleA)
+  x$frequency <- ifelse(x$assessed_allele == x$AlleleB, x$AlleleB_all, 1 - x$AlleleB_all)
   cbind(x, per_allele(x$z, x$n, x$frequency))
 }
 
 #variants of the region with statistics for GLP1R expression and for the factor
 read_region <- function() {
   factor_gwas <- read.csv(file.path(data_dir, "factor_region.csv.gz"))
-  d <- merge(read_expression(), factor_gwas, by = c("SNP", "pos"), suffixes = c("_expression", "_factor"))
+  expression <- read_expression()
+  d <- merge(expression, factor_gwas, by = c("SNP", "pos"), suffixes = c("_expression", "_factor"))
   d <- d[order(d$pos), ]
-  stopifnot(!anyDuplicated(d$SNP), nrow(d) == nrow(factor_gwas))
+  stopifnot(!anyDuplicated(d$SNP), nrow(d) == sum(factor_gwas$SNP %in% expression$SNP), nrow(d) == 3232)
   d
 }
 

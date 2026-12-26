@@ -1,6 +1,6 @@
 "exposure","outcome","id.exposure","id.outcome","samplesize","SNP","b","se","p","up","lo","tot"
-"GLP1R expression (eQTLGen)","general factor for age-related disease","expression","ardfactor",,"rs9283907",-0.324889218980487,0.169117810560828,0.0547213427486559,0.00658168971873563,-0.65636012767971,0.01
-"GLP1R expression (eQTLGen)","general factor for age-related disease","expression","ardfactor",,"rs1018437",-0.334805368767109,0.146786172460373,0.0225540472214993,-0.0471044707447778,-0.622506266789441,0.01
-"GLP1R expression (eQTLGen)","general factor for age-related disease","expression","ardfactor",,"rs10305420",-0.203100738954284,0.0726711721165504,0.00519332750658785,-0.0606652416058456,-0.345536236302723,0.01
-"GLP1R expression (eQTLGen)","general factor for age-related disease","expression","ardfactor",,"",,0.0986315390511396,0.00421307892073969,,,1
-"GLP1R expression (eQTLGen)","general factor for age-related disease","expression","ardfactor",,"All",-0.282258895508419,0.0986315390511396,0.00421307892073969,-0.088941078968185,-0.475576712048652,1
+"GLP1R expression (eQTLGen)","general factor for age-related disease","expression","ardfactor",,"rs9283907",-0.329509733273312,0.164944553004553,0.0457491943974529,-0.00621840938438878,-0.652801057162235,0.01
+"GLP1R expression (eQTLGen)","general factor for age-related disease","expression","ardfactor",,"rs1018437",-0.320038478202063,0.147450116510692,0.0299700149137702,-0.0310362498411064,-0.60904070656302,0.01
+"GLP1R expression (eQTLGen)","general factor for age-related disease","expression","ardfactor",,"rs10305420",-0.199632676876489,0.0712317313549425,0.00506955284823175,-0.0600184834208015,-0.339246870332176,0.01
+"GLP1R expression (eQTLGen)","general factor for age-related disease","expression","ardfactor",,"",,0.0969021672487312,0.00423394157229748,,,1
+"GLP1R expression (eQTLGen)","general factor for age-related disease","expression","ardfactor",,"All",-0.277158109355471,0.0969021672487312,0.00423394157229748,-0.0872298615479575,-0.467086357162984,1

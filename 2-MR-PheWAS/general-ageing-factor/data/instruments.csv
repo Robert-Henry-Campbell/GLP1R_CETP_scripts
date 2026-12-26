@@ -1,8 +1,7 @@
 set,SNP,effect_allele,other_allele,eaf,beta,se,p,n,n_cases,source
-expression,rs9283907,A,G,0.171,0.0513465,0.00584266,1.5225e-18,29294,NA,eQTLGen (Vosa et al. 2021)
-expression,rs1018437,C,T,0.384,-0.0426925,0.00581032,2.015e-13,29621,NA,eQTLGen (Vosa et al. 2021)
-expression,rs10305420,T,C,0.388,0.0373260,0.00586362,1.95e-10,29085,NA,eQTLGen (Vosa et al. 2021)
-expression,rs114977861,C,T,0.014,0.1116119,0.01756008,2.07e-10,3243,NA,eQTLGen (Vosa et al. 2021)
+expression,rs9283907,A,G,0.15076103500761,0.101336135327267,0.011530931854904,1.5225e-18,29294,NA,eQTLGen (Vosa et al. 2021)
+expression,rs1018437,C,T,0.436501672492201,-0.0608137613498852,0.00827657108345267,2.015e-13,29621,NA,eQTLGen (Vosa et al. 2021)
+expression,rs10305420,T,C,0.364332016416708,0.0548062985413806,0.00860962636338198,1.9453e-10,29085,NA,eQTLGen (Vosa et al. 2021)
 T2D,rs10305420,T,C,0.39,0.032,0.004,5.11e-14,1407282,228499,Daghlas et al. 2021; GWAS of Vujkovic et al. 2020; effects with reversed sign
 T2D,rs75151020,C,A,0.09,-0.041,0.007,1.37e-09,1407282,228499,Daghlas et al. 2021; GWAS of Vujkovic et al. 2020; effects with reversed sign
 T2D,rs2268647,T,C,0.52,-0.021,0.004,4.95e-08,1407282,228499,Daghlas et al. 2021; GWAS of Vujkovic et al. 2020; effects with reversed sign

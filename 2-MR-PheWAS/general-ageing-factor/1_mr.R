@@ -18,13 +18,12 @@ expression <- read_expression()
 e <- which(instruments$set == "expression")
 x <- expression[match(instruments$SNP[e], expression$SNP), ]
 
-#check: eQTLGen's file gives the values of the paper's table, effect = Z / sqrt(n) and standard error = 1 / sqrt(n)
+#check: eQTLGen's file gives the effects per allele of the instrument table
 stopifnot(x$assessed_allele == instruments$effect_allele[e], x$n == instruments$n[e],
-          abs(x$z / sqrt(x$n) / instruments$beta[e] - 1) < 1e-4, abs(sqrt(x$n) * instruments$se[e] - 1) < 1e-5)
+          abs(x$beta / instruments$beta[e] - 1) < 1e-9, abs(x$se / instruments$se[e] - 1) < 1e-9)
 
-#expression effects per allele, the scale of the factor GWAS; T2D and BMI effects as given, with reversed sign, so that
-#every exposure has the direction of a GLP1R agonist
-instruments[e, c("beta", "se", "eaf", "p")] <- x[c("beta", "se", "frequency", "p")]
+#expression effects are per allele, the scale of the factor GWAS; T2D and BMI effects are as given, with reversed sign, so
+#that every exposure has the direction of a GLP1R agonist
 instruments$F_statistic <- (instruments$beta / instruments$se)^2
 
 ####outcome: the factor GWAS at the instruments
