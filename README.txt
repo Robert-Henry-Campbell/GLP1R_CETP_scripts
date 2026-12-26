@@ -55,17 +55,6 @@ The Python scripts 5_figure_2.py and 6_glp1r_category_consolidated.py (pandas an
 
 The GLP1R expression results of the paper come from 2-MR-PheWAS/glp1r-expression. The scripts in 2-MR-PheWAS/prephenoscanner and 2-MR-PheWAS/postphenoscanner that name GLP1R use an older set of instruments.
 
-To run the MR-PheWAS of CETP, for both sexes, women and men:
-
-R:
-###
-Sys.setenv(ARDMR_CACHE_DIR = "FOLDER FOR DOWNLOADS AND RESULTS")
-source("2-MR-PheWAS/cetp/2_fill_cache.R")
-source("2-MR-PheWAS/cetp/3_mr_phewas.R")
-###
-
-You will need the same as for GLP1R expression, and about an hour. It needs no token and not the 800gb of GWAS files. The data folder of 2-MR-PheWAS/cetp holds the published instruments, the CETP region of the GWAS of CETP concentration, and the effects of the instruments on every disease; the scripts named 0_ show how the last two were extracted. All results are in the direction of a CETP inhibitor: 1_instruments.R gives the published effects the opposite sign, so that every effect is per SD decrease in CETP.
-
 To run the colocalization of the MR-PheWAS and the MR of GLP1R on the general genetic factor for age-related disease:
 
 R:
