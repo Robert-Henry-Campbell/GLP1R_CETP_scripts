@@ -1,5 +1,5 @@
-#Collects the input of the colocalization scripts from the MR-PheWAS runs of May 2026 (output of ardmr).
-#It needs the run folders (4.3 GB) and has been run once; its output is in data/, so scripts 1 to 3 do not need the runs.
+#Collects the input of the colocalization scripts from the MR-PheWAS runs (output of ardmr).
+#It needs the run folders; its output is in data/, so scripts 1 to 3 do not need the runs.
 #A run whose files are already in data/ is skipped; delete its files to extract it again.
 
 rm(list = ls())
@@ -7,8 +7,8 @@ rm(list = ls())
 script_dir <- dirname(this.path::this.path())
 setwd(normalizePath(file.path(script_dir, "..", "..")))
 
-#folder with the runs: <exposure>/<sex>/EUR/<run id>
-runs_dir <- Sys.getenv("MR_RUNS_DIR", "C:/Users/Robert/Downloads/ardmr/output/0_revision_results")
+#folder with the runs, <exposure>/<sex>/EUR/<run id>; those of BMI and CETP are in its folder 0_revision_results
+runs_dir <- Sys.getenv("MR_RUNS_DIR", "C:/Users/Robert/Downloads/ardmr/output")
 data_dir <- "2-MR-PheWAS/colocalization/data"
 
 runs <- read.csv(file.path(data_dir, "runs.csv"))
@@ -18,7 +18,9 @@ for (i in seq_len(nrow(runs))) {
   tag <- paste(run$run, run$sex, sep = "_")
   files <- file.path(data_dir, paste0(c("results_", "snps_", "outcome_snps_"), tag, c(".csv", ".csv.gz", ".csv.gz")))
   if (all(file.exists(files))) next
-  run_dir <- file.path(runs_dir, run$run, run$sex, "EUR", run$run_id)
+  run_dir <- file.path(c(runs_dir, file.path(runs_dir, "0_revision_results")), run$run, run$sex, "EUR", run$run_id)
+  run_dir <- run_dir[dir.exists(run_dir)]
+  stopifnot(length(run_dir) == 1)
 
   ####main results: one row per outcome
   x <- as.data.frame(readRDS(file.path(run_dir, "results.rds"))$MR_df)
@@ -37,6 +39,9 @@ for (i in seq_len(nrow(runs))) {
   folders <- dirname(list.files(run_dir, "^coloc_aligned_data\\.csv$", recursive = TRUE, full.names = TRUE))
   icd10 <- sub("^(Diagnoses_-_main_ICD10_)?([A-Z][0-9]{2})_.*", "\\2", basename(dirname(dirname(folders))))
   stopifnot(!anyDuplicated(icd10), icd10 %in% results$icd10)
+  #ardmr cannot save the data of a test on Windows if the disease name makes the path longer than 260 characters
+  unsaved <- setdiff(results$icd10[results$coloc_loci %in% 1], icd10)
+  if (length(unsaved)) cat(tag, ": tested, but without saved data:", unsaved, "\n")
   saved <- do.call(rbind, lapply(file.path(folders, "coloc_abf_summary.csv"), read.csv))
   k <- match(results$icd10, icd10)
   for (h in 0:4) results[[paste0("saved_H", h)]] <- saved[[paste0("PP.H", h)]][k]

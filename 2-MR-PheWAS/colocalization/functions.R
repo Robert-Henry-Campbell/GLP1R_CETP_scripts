@@ -3,7 +3,7 @@
 data_dir <- "2-MR-PheWAS/colocalization/data"
 out_dir  <- "3-output/colocalization"
 
-#the five MR-PheWAS runs with colocalization
+#the five MR-PheWAS runs with colocalization; coloc_rule is the rule by which the run itself counted a pass
 runs <- read.csv(file.path(data_dir, "runs.csv"))
 
 #priors of the paper (coloc defaults)
@@ -17,15 +17,14 @@ read_run <- function(run, sex) {
        outcome_snps = read.csv(file.path(data_dir, paste0("outcome_snps_", tag, ".csv.gz"))))
 }
 
-#coloc.abf for one outcome, with the inputs that ardmr gives it. Neale lab effects are risk differences: with
-#log_odds = TRUE, effect and standard error are divided by s(1 - s), s being the case fraction, which gives log odds
-#ratios, the scale that coloc.abf assumes for a case-control trait.
-run_coloc <- function(data, icd10, n_exposure, effect_scale, log_odds = TRUE) {
+#coloc.abf for one outcome, with the inputs that ardmr gives it. The outcome effects are log odds ratios, the scale that
+#coloc.abf assumes for a case-control trait: ardmr divides the risk differences of the Neale lab and their standard errors
+#by s(1 - s), s being the case fraction, before it saves them.
+run_coloc <- function(data, icd10, n_exposure) {
   o <- data$outcome_snps[data$outcome_snps$icd10 == icd10, ]
   d <- cbind(data$snps[match(o$pos, data$snps$pos), ], o[c("beta_out", "se_out", "eaf_out")])
   counts <- data$results[data$results$icd10 == icd10, c("n_cases", "n_controls")]
   s <- counts$n_cases / (counts$n_cases + counts$n_controls)
-  k <- if (effect_scale == "risk difference" && log_odds) s * (1 - s) else 1
   maf <- function(eaf) {
     m <- pmin(eaf, 1 - eaf)
     ifelse(is.na(m) | m <= 0, 0.05, m)
@@ -33,7 +32,7 @@ run_coloc <- function(data, icd10, n_exposure, effect_scale, log_odds = TRUE) {
   id <- paste0("chr", d$chr, "_", d$pos)
   exposure <- list(beta = d$beta_exp, varbeta = d$se_exp^2, MAF = maf(d$eaf_exp), N = n_exposure, type = "quant",
                    snp = id, position = d$pos)
-  outcome <- list(beta = d$beta_out / k, varbeta = (d$se_out / k)^2, MAF = maf(d$eaf_out),
+  outcome <- list(beta = d$beta_out, varbeta = d$se_out^2, MAF = maf(d$eaf_out),
                   N = counts$n_cases + counts$n_controls, type = "cc", s = s, snp = id, position = d$pos)
   capture.output(r <- suppressWarnings(coloc::coloc.abf(exposure, outcome, p1 = priors$p1, p2 = priors$p2, p12 = priors$p12)))
   r
