@@ -1,0 +1,6 @@
+"id.exposure","id.outcome","outcome","exposure","method","nsnp","b","se","pval"
+"GLP1R_eQTL","ebi-a-GCST90029032","Hair color (dark brown)","GLP1R expression (eQTLGen)","MR Egger",3,0.0561082277381333,0.0344527467975934,0.350573632094614
+"GLP1R_eQTL","ebi-a-GCST90029032","Hair color (dark brown)","GLP1R expression (eQTLGen)","Weighted median",3,0.00133148787279211,0.0106834536080916,0.900815806361202
+"GLP1R_eQTL","ebi-a-GCST90029032","Hair color (dark brown)","GLP1R expression (eQTLGen)","Inverse variance weighted",3,0.00231292271381182,0.0102089934657455,0.820767943827905
+"GLP1R_eQTL","ebi-a-GCST90029032","Hair color (dark brown)","GLP1R expression (eQTLGen)","Simple mode",3,-0.00811229018882205,0.0153164298053388,0.649273568991257
+"GLP1R_eQTL","ebi-a-GCST90029032","Hair color (dark brown)","GLP1R expression (eQTLGen)","Weighted mode",3,-0.00183758622297901,0.0151674653868026,0.914644426963207
