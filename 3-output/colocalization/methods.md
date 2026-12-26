@@ -25,5 +25,5 @@ The disease GWAS come from UK Biobank, as three-character ICD-10 codes. The Neal
 - **Region.** 500 kb on either side of each instrument; overlapping windows are joined, which gives one region per test.
 - **Priors.** The coloc defaults: p1 = p2 = 1 × 10⁻⁴ and p12 = 1 × 10⁻⁵.
 - **Effect scale.** The Neale lab effects are risk differences. Effects and standard errors were divided by s(1 − s), where s is the proportion of cases, to give log odds ratios, the scale that coloc.abf assumes.
-- **Pass rule.** A test passes if H4 > H3. The aim is to test for confounding by LD, and the instrument sets contain several causal variants by design, so a high H4 alone is not a suitable requirement. The rule was adopted after an initial analysis with H4 > 0.80, in which no test passed.
+- **Pass rule.** A test passes if H4 > H3. The aim is to test for confounding by LD, and the instrument sets contain several causal variants by design, so a high H4 alone is not a suitable requirement. The rule was adopted after an initial analysis with H4 > 0.80, in which only one of the 141 tests passed.
 - **Sensitivity to p12.** H4/H3 is proportional to p12, so each test has one value of p12 above which it passes: p12 × H3/H4.
