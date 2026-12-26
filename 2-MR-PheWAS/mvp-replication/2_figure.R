@@ -1,5 +1,6 @@
 #Forest plot of the effect of GLP1R expression on two osteoarthritis phenotypes of the Million Veteran Program
-#Written with its plotted values and legend to 3-output/mvp-replication/figures. The paper uses the same file.
+#Written with its plotted values and legend to 3-output/mvp-replication/figures, and copied to 1-main-figures of the paper, if
+#that folder is there.
 
 rm(list = ls())
 
@@ -14,6 +15,10 @@ out_dir <- "3-output/mvp-replication"
 figure_dir <- file.path(out_dir, "figures")
 dir.create(figure_dir, recursive = TRUE, showWarnings = FALSE)
 stem <- file.path(figure_dir, "mvp-m15-forest")
+
+#folder of the paper
+paper_dir <- Sys.getenv("PAPER_DIR", "G:/My Drive/Documents/0Oxford_main/ARD paper/4_paper_stuff/output-revision-live-16.5.26/1-revising_ARD_paper_molecular")
+paper_figures <- file.path(paper_dir, "1-main-figures")
 
 estimates <- read.csv(file.path(out_dir, "mr_estimates.csv"), colClasses = c(phecode = "character"))
 label <- c("740.3" = "More than one site", "740.1" = "Localized")
@@ -71,3 +76,9 @@ writeLines(enc2utf8(sprintf(paste(
   "ratios per one standard deviation increase in whole blood GLP1R expression, and wings show 95%% confidence intervals. The",
   "dashed line marks an odds ratio of one, implying no effect. \u201cp\u201d represents the nominal two-sided p-value."),
   n("740.3"), n("740.1"))), paste0(stem, ".legend.txt"), useBytes = TRUE)
+
+####copy for the paper
+if (dir.exists(paper_figures)) {
+  stopifnot(file.copy(paste0(stem, ".png"), file.path(paper_figures, "Figure 4 mvp-m15-forest.png"), overwrite = TRUE))
+}
+cat("mvp-m15-forest", if (dir.exists(paper_figures)) "(copied to the paper)", "\n")
