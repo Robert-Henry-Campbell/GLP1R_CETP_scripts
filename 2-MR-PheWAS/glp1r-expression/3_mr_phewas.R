@@ -1,5 +1,5 @@
 #MR-PheWAS of GLP1R expression in blood: both sexes (Pan-UKB), women and men (Neale lab)
-#Run 2_fill_cache.R first. The run takes about two hours and needs the internet, because colocalization fetches regional
+#Run 2_fill_cache.R first. The run takes about four hours and needs the internet, because colocalization fetches regional
 #statistics from Pan-UKB. The results go to <ARDMR_CACHE_DIR>/output/glp1r-expression/<both, female or male>/EUR/<run id>.
 
 rm(list = ls())

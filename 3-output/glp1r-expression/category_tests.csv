@@ -1,0 +1,141 @@
+"group","analysis","test","category","n_in","n_out","SES","p","q","permutations","exact"
+"both","all diseases that pass","age-related against other diseases",,60,49,-0.456625182516035,0.667433256674333,0.667433256674333,10000,FALSE
+"both","all diseases that pass","level 1","Communicable, maternal, neonatal, and nutritional diseases",15,94,0.688681656035998,0.480951904809519,0.689331066893311,10000,FALSE
+"both","all diseases that pass","level 1","Injuries",4,105,0.286378029787776,0.689331066893311,0.689331066893311,10000,FALSE
+"both","all diseases that pass","level 1","Non-communicable diseases",90,19,-0.789180756232549,0.436756324367563,0.689331066893311,10000,FALSE
+"both","all diseases that pass","level 2","Cardiovascular diseases",15,94,-0.0764327708946826,0.94020597940206,1,10000,FALSE
+"both","all diseases that pass","level 2","Chronic respiratory diseases",1,108,0.349549090658631,0.357564243575642,0.682065126820651,10000,FALSE
+"both","all diseases that pass","level 2","Diabetes and kidney diseases",5,104,-3.31081666820313,0.0110988901109889,0.177582241775822,10000,FALSE
+"both","all diseases that pass","level 2","Digestive diseases",15,94,-0.624881948863464,0.524447555244476,0.762832807628328,10000,FALSE
+"both","all diseases that pass","level 2","Enteric infections",3,106,0.00597315766822182,0.994100589941006,1,10000,FALSE
+"both","all diseases that pass","level 2","Maternal and neonatal disorders",9,100,0.847723624042631,0.336366363363664,0.682065126820651,10000,FALSE
+"both","all diseases that pass","level 2","Mental disorders",3,106,0.63707210093057,0.352564743525647,0.682065126820651,10000,FALSE
+"both","all diseases that pass","level 2","Musculoskeletal disorders",11,98,1.89609192237213,0.0628937106289371,0.503149685031497,10000,FALSE
+"both","all diseases that pass","level 2","Neoplasms",7,102,-0.648257473973842,0.440955904409559,0.705529447055295,10000,FALSE
+"both","all diseases that pass","level 2","Neurological disorders",6,103,0.858530931017012,0.297670232976702,0.682065126820651,10000,FALSE
+"both","all diseases that pass","level 2","Nutritional deficiencies",1,108,0.000991780437635299,1,1,10000,FALSE
+"both","all diseases that pass","level 2","Other infectious diseases",2,107,0.00585192485872531,0.992700729927007,1,10000,FALSE
+"both","all diseases that pass","level 2","Other non-communicable diseases",19,90,-0.865894985905365,0.383661633836616,0.682065126820651,10000,FALSE
+"both","all diseases that pass","level 2","Skin and subcutaneous diseases",6,103,0.736127216499952,0.364263573642636,0.682065126820651,10000,FALSE
+"both","all diseases that pass","level 2","Substance use disorders",2,107,0.557197525570336,0.348265173482652,0.682065126820651,10000,FALSE
+"both","all diseases that pass","level 2","Unintentional injuries",4,105,0.272147495557831,0.712728727127287,0.95030496950305,10000,FALSE
+"both","all diseases that pass","level 3","Adverse effects of medical treatment",3,40,0.103399870867952,0.91990800919908,0.927907209279072,10000,FALSE
+"both","all diseases that pass","level 3","Alcohol use disorders",1,42,0.200266889341866,0.677632236776322,0.872662733726627,10000,FALSE
+"both","all diseases that pass","level 3","Anxiety disorders",1,42,0.825447850663177,0.161583841615838,0.673646921022183,10000,FALSE
+"both","all diseases that pass","level 3","Atrial fibrillation and flutter",1,42,-0.223650783361386,0.62983701629837,0.872662733726627,10000,FALSE
+"both","all diseases that pass","level 3","Bacterial skin diseases",3,40,0.843303875355581,0.185481451854815,0.673646921022183,10000,FALSE
+"both","all diseases that pass","level 3","Breast cancer",1,42,0.043907270141598,0.927907209279072,0.927907209279072,10000,FALSE
+"both","all diseases that pass","level 3","Cardiomyopathy and myocarditis",1,42,0.171237770406881,0.698130186981302,0.872662733726627,10000,FALSE
+"both","all diseases that pass","level 3","Chronic kidney disease",4,39,-3.07837512164951,0.0203979602039796,0.407959204079592,10000,FALSE
+"both","all diseases that pass","level 3","Cirrhosis and other chronic liver diseases",1,42,0.518735728344865,0.288771122887711,0.721927807219278,10000,FALSE
+"both","all diseases that pass","level 3","Dermatitis",1,42,0.238536237896264,0.511248875112489,0.872662733726627,10000,FALSE
+"both","all diseases that pass","level 3","Diarrheal diseases",3,40,0.205033022113903,0.813318668133187,0.903687409036874,10000,FALSE
+"both","all diseases that pass","level 3","Drug use disorders",1,42,0.670739130297834,0.233776622337766,0.673646921022183,10000,FALSE
+"both","all diseases that pass","level 3","Foreign body",1,42,0.731992700733959,0.215878412158784,0.673646921022183,10000,FALSE
+"both","all diseases that pass","level 3","Gynecological diseases",9,34,-0.312282385665557,0.75972402759724,0.893792973643812,10000,FALSE
+"both","all diseases that pass","level 3","Headache disorders",1,42,0.349307915987516,0.393560643935606,0.872662733726627,10000,FALSE
+"both","all diseases that pass","level 3","Low back pain",2,41,0.738611244095755,0.235776422357764,0.673646921022183,10000,FALSE
+"both","all diseases that pass","level 3","Maternal disorders",3,40,0.446348491034872,0.53024697530247,0.872662733726627,10000,FALSE
+"both","all diseases that pass","level 3","Oral disorders",4,39,0.363362311645831,0.658034196580342,0.872662733726627,10000,FALSE
+"both","all diseases that pass","level 3","Other neoplasms",1,42,-1.54073313488737,0.0460953904609539,0.460953904609539,10000,FALSE
+"both","all diseases that pass","level 3","Psoriasis",1,42,0.232541198036427,0.580641935806419,0.872662733726627,10000,FALSE
+"female","all diseases that pass","age-related against other diseases",,104,112,0.703070952787286,0.493350664933507,0.493350664933507,10000,FALSE
+"female","all diseases that pass","level 1","Communicable, maternal, neonatal, and nutritional diseases",40,176,-0.613911494834009,0.540845915408459,0.563743625637436,10000,FALSE
+"female","all diseases that pass","level 1","Injuries",1,215,0.330672479531787,0.486451354864514,0.563743625637436,10000,FALSE
+"female","all diseases that pass","level 1","Non-communicable diseases",175,41,0.577494262773981,0.563743625637436,0.563743625637436,10000,FALSE
+"female","all diseases that pass","level 2","Cardiovascular diseases",19,197,2.4275752834651,0.0202979702029797,0.338966103389661,10000,FALSE
+"female","all diseases that pass","level 2","Chronic respiratory diseases",14,202,-0.848634913592549,0.360763923607639,0.722177782221778,10000,FALSE
+"female","all diseases that pass","level 2","Diabetes and kidney diseases",5,211,-1.04000333635881,0.231276872312769,0.722177782221778,10000,FALSE
+"female","all diseases that pass","level 2","Digestive diseases",18,198,-0.381116647093404,0.688931106889311,0.826717328267173,10000,FALSE
+"female","all diseases that pass","level 2","Enteric infections",3,213,0.165049672161087,0.785421457854215,0.883599140085991,10000,FALSE
+"female","all diseases that pass","level 2","HIV/AIDS and sexually transmitted infections",3,213,-0.347966342246483,0.586541345865414,0.812134171198265,10000,FALSE
+"female","all diseases that pass","level 2","Maternal and neonatal disorders",24,192,-0.99133597827364,0.31046895310469,0.722177782221778,10000,FALSE
+"female","all diseases that pass","level 2","Mental disorders",4,212,-0.553376715607388,0.441655834416558,0.722177782221778,10000,FALSE
+"female","all diseases that pass","level 2","Musculoskeletal disorders",23,193,-0.152532561069749,0.877412258774123,0.929024744584365,10000,FALSE
+"female","all diseases that pass","level 2","Neoplasms",35,181,1.96795467633231,0.0462953704629537,0.338966103389661,10000,FALSE
+"female","all diseases that pass","level 2","Neurological disorders",11,205,-1.93004675497078,0.0564943505649435,0.338966103389661,10000,FALSE
+"female","all diseases that pass","level 2","Nutritional deficiencies",1,215,0.00535959886624347,0.974002599740026,0.974002599740026,10000,FALSE
+"female","all diseases that pass","level 2","Other infectious diseases",3,213,-0.283807722631588,0.641535846415358,0.824831802534032,10000,FALSE
+"female","all diseases that pass","level 2","Other non-communicable diseases",31,185,-0.789222279486873,0.427257274272573,0.722177782221778,10000,FALSE
+"female","all diseases that pass","level 2","Respiratory infections and tuberculosis",6,210,0.732360359016917,0.36966303369663,0.722177782221778,10000,FALSE
+"female","all diseases that pass","level 2","Skin and subcutaneous diseases",13,203,0.664981548108054,0.481451854814519,0.722177782221778,10000,FALSE
+"female","all diseases that pass","level 2","Substance use disorders",2,214,-0.549041586154094,0.369463053694631,0.722177782221778,10000,FALSE
+"female","all diseases that pass","level 2","Unintentional injuries",1,215,0.339328486586375,0.472352764723528,0.722177782221778,10000,FALSE
+"female","all diseases that pass","level 3","Alcohol use disorders",2,92,-0.71979185344684,0.319368063193681,0.861213878612139,10000,FALSE
+"female","all diseases that pass","level 3","Anxiety disorders",1,93,-1.51518288480107,0.0941905809419058,0.861213878612139,10000,FALSE
+"female","all diseases that pass","level 3","Atrial fibrillation and flutter",1,93,-0.0729403782240628,0.925507449255074,0.975502449755025,10000,FALSE
+"female","all diseases that pass","level 3","Bacterial skin diseases",5,89,1.17169878085924,0.218078192180782,0.861213878612139,10000,FALSE
+"female","all diseases that pass","level 3","Brain and central nervous system cancer",1,93,0.804864815955495,0.247375262473753,0.861213878612139,10000,FALSE
+"female","all diseases that pass","level 3","Cardiomyopathy and myocarditis",1,93,-1.06805180243635,0.152384761523848,0.861213878612139,10000,FALSE
+"female","all diseases that pass","level 3","Cervical cancer",1,93,-0.129900202495172,0.875312468753125,0.975502449755025,10000,FALSE
+"female","all diseases that pass","level 3","Chronic kidney disease",5,89,-1.31859877287908,0.172282771722828,0.861213878612139,10000,FALSE
+"female","all diseases that pass","level 3","Chronic obstructive pulmonary disease",1,93,-0.449402251452181,0.416958304169583,0.861213878612139,10000,FALSE
+"female","all diseases that pass","level 3","Cirrhosis and other chronic liver diseases",1,93,-0.273455882594009,0.578542145785422,0.861213878612139,10000,FALSE
+"female","all diseases that pass","level 3","Colon and rectum cancer",3,91,0.207760015445105,0.782821717828217,0.975502449755025,10000,FALSE
+"female","all diseases that pass","level 3","Depressive disorders",2,92,0.269336868693614,0.6998300169983,0.966431928235748,10000,FALSE
+"female","all diseases that pass","level 3","Diarrheal diseases",3,91,0.0266390118934054,0.975502449755025,0.975502449755025,10000,FALSE
+"female","all diseases that pass","level 3","Esophageal cancer",1,93,0.0328165303628264,0.968203179682032,0.975502449755025,10000,FALSE
+"female","all diseases that pass","level 3","Foreign body",1,93,0.237894723633987,0.593940605939406,0.861213878612139,10000,FALSE
+"female","all diseases that pass","level 3","Gynecological diseases",16,78,-0.608934652112236,0.538946105389461,0.861213878612139,10000,FALSE
+"female","all diseases that pass","level 3","Headache disorders",2,92,-0.205216029528117,0.778022197780222,0.975502449755025,10000,FALSE
+"female","all diseases that pass","level 3","HIV/AIDS",1,93,-2.31612590856641,0.0620937906209379,0.861213878612139,10000,FALSE
+"female","all diseases that pass","level 3","Leukemia",1,93,-0.119183318824101,0.897710228977102,0.975502449755025,10000,FALSE
+"female","all diseases that pass","level 3","Low back pain",2,92,-0.507498583150081,0.453054694530547,0.861213878612139,10000,FALSE
+"female","all diseases that pass","level 3","Maternal disorders",4,90,0.0995297543254354,0.906709329067093,0.975502449755025,10000,FALSE
+"female","all diseases that pass","level 3","Multiple sclerosis",1,93,-0.32173970220504,0.495350464953505,0.861213878612139,10000,FALSE
+"female","all diseases that pass","level 3","Non-Hodgkin lymphoma",2,92,-0.823999852453848,0.273572642735726,0.861213878612139,10000,FALSE
+"female","all diseases that pass","level 3","Oral disorders",6,88,-0.543761757484069,0.564843515648435,0.861213878612139,10000,FALSE
+"female","all diseases that pass","level 3","Other neoplasms",20,74,2.8962619993527,0.0032996700329967,0.0956904309569043,10000,FALSE
+"female","all diseases that pass","level 3","Other skin and subcutaneous diseases",6,88,-0.666278145487651,0.475052494750525,0.861213878612139,10000,FALSE
+"female","all diseases that pass","level 3","Otitis media",2,92,0.659837724233753,0.357464253574643,0.861213878612139,10000,FALSE
+"female","all diseases that pass","level 3","Pruritus",1,93,-0.281414703259364,0.57004299570043,0.861213878612139,10000,FALSE
+"female","all diseases that pass","level 3","Psoriasis",1,93,0.472954663842577,0.405959404059594,0.861213878612139,10000,FALSE
+"male","all diseases that pass","age-related against other diseases",,135,54,-1.0395035072081,0.301769823017698,0.301769823017698,10000,FALSE
+"male","all diseases that pass","level 1","Communicable, maternal, neonatal, and nutritional diseases",7,182,2.47406936106253,0.0163983601639836,0.0301469853014699,10000,FALSE
+"male","all diseases that pass","level 1","Injuries",15,174,1.02320515944298,0.307069293070693,0.307069293070693,10000,FALSE
+"male","all diseases that pass","level 1","Non-communicable diseases",167,22,-2.32029777606228,0.0200979902009799,0.0301469853014699,10000,FALSE
+"male","all diseases that pass","level 2","Cardiovascular diseases",26,163,0.453135055917047,0.650834916508349,0.71296441784393,10000,FALSE
+"male","all diseases that pass","level 2","Chronic respiratory diseases",12,177,0.658488306534524,0.506949305069493,0.687306269373063,10000,FALSE
+"male","all diseases that pass","level 2","Diabetes and kidney diseases",5,184,-2.55658353826849,0.0144985501449855,0.206979302069793,10000,FALSE
+"male","all diseases that pass","level 2","Digestive diseases",22,167,0.719921870953039,0.476452354764524,0.687306269373063,10000,FALSE
+"male","all diseases that pass","level 2","Enteric infections",2,187,1.08744540813375,0.233676632336766,0.687306269373063,10000,FALSE
+"male","all diseases that pass","level 2","Mental disorders",5,184,0.2341326772732,0.797320267973203,0.797320267973203,10000,FALSE
+"male","all diseases that pass","level 2","Musculoskeletal disorders",26,163,-0.601565118305693,0.548845115488451,0.687306269373063,10000,FALSE
+"male","all diseases that pass","level 2","Neoplasms",34,155,-0.631280077325204,0.527547245275472,0.687306269373063,10000,FALSE
+"male","all diseases that pass","level 2","Neurological disorders",11,178,0.429414062768605,0.665433456654335,0.71296441784393,10000,FALSE
+"male","all diseases that pass","level 2","Other infectious diseases",1,188,2.95464307871017,0.0275972402759724,0.206979302069793,10000,FALSE
+"male","all diseases that pass","level 2","Other non-communicable diseases",12,177,-0.944784975438618,0.341365863413659,0.687306269373063,10000,FALSE
+"male","all diseases that pass","level 2","Respiratory infections and tuberculosis",4,185,0.9865500525358,0.291970802919708,0.687306269373063,10000,FALSE
+"male","all diseases that pass","level 2","Skin and subcutaneous diseases",13,176,-1.39538674322993,0.162083791620838,0.687306269373063,10000,FALSE
+"male","all diseases that pass","level 2","Substance use disorders",1,188,0.240057935708085,0.54984501549845,0.687306269373063,10000,FALSE
+"male","all diseases that pass","level 2","Unintentional injuries",15,174,1.04209834898529,0.292770722927707,0.687306269373063,10000,FALSE
+"male","all diseases that pass","level 3","Adverse effects of medical treatment",14,56,1.11657954709371,0.272272772722728,0.735136486351365,10000,FALSE
+"male","all diseases that pass","level 3","Alcohol use disorders",1,69,0.26502671109627,0.624937506249375,0.979502049795021,10000,FALSE
+"male","all diseases that pass","level 3","Anxiety disorders",1,69,1.51674509419223,0.126487351264874,0.569193080691931,10000,FALSE
+"male","all diseases that pass","level 3","Atrial fibrillation and flutter",1,69,-0.0170101492629043,0.967503249675033,0.979502049795021,10000,FALSE
+"male","all diseases that pass","level 3","Bacterial skin diseases",4,66,-0.432454190123954,0.647835216478352,0.979502049795021,10000,FALSE
+"male","all diseases that pass","level 3","Bladder cancer",1,69,-0.119747237192533,0.789421057894211,0.979502049795021,10000,FALSE
+"male","all diseases that pass","level 3","Cardiomyopathy and myocarditis",1,69,0.998873681540956,0.228977102289771,0.735136486351365,10000,FALSE
+"male","all diseases that pass","level 3","Chronic kidney disease",4,66,-1.77248613303552,0.0781921807819218,0.569193080691931,10000,FALSE
+"male","all diseases that pass","level 3","Chronic obstructive pulmonary disease",1,69,0.0950509590967449,0.858114188581142,0.979502049795021,10000,FALSE
+"male","all diseases that pass","level 3","Cirrhosis and other chronic liver diseases",1,69,-1.6425527123653,0.112888711128887,0.569193080691931,10000,FALSE
+"male","all diseases that pass","level 3","Colon and rectum cancer",3,67,-0.113372346258822,0.903709629037096,0.979502049795021,10000,FALSE
+"male","all diseases that pass","level 3","Depressive disorders",2,68,0.158880262253175,0.840615938406159,0.979502049795021,10000,FALSE
+"male","all diseases that pass","level 3","Diarrheal diseases",2,68,1.07439002496709,0.250774922507749,0.735136486351365,10000,FALSE
+"male","all diseases that pass","level 3","Foreign body",1,69,0.20521102925229,0.656434356564344,0.979502049795021,10000,FALSE
+"male","all diseases that pass","level 3","Headache disorders",2,68,0.387653903488763,0.641235876412359,0.979502049795021,10000,FALSE
+"male","all diseases that pass","level 3","Larynx cancer",1,69,1.64338524670523,0.109489051094891,0.569193080691931,10000,FALSE
+"male","all diseases that pass","level 3","Leukemia",1,69,1.03461613762926,0.206779322067793,0.735136486351365,10000,FALSE
+"male","all diseases that pass","level 3","Low back pain",1,69,0.177474176484053,0.70962903709629,0.979502049795021,10000,FALSE
+"male","all diseases that pass","level 3","Multiple myeloma",1,69,-2.03772599510195,0.0695930406959304,0.569193080691931,10000,FALSE
+"male","all diseases that pass","level 3","Multiple sclerosis",1,69,0.708098994174935,0.404659534046595,0.979502049795021,10000,FALSE
+"male","all diseases that pass","level 3","Non-Hodgkin lymphoma",3,67,-0.0530081353030774,0.955204479552045,0.979502049795021,10000,FALSE
+"male","all diseases that pass","level 3","Non-melanoma skin cancer",1,69,0.113770563537196,0.825817418258174,0.979502049795021,10000,FALSE
+"male","all diseases that pass","level 3","Oral disorders",5,65,-0.679632328886485,0.484751524847515,0.979502049795021,10000,FALSE
+"male","all diseases that pass","level 3","Other neoplasms",6,64,0.618916617961336,0.525947405259474,0.979502049795021,10000,FALSE
+"male","all diseases that pass","level 3","Other skin and subcutaneous diseases",7,63,-1.83182026732814,0.0700929907009299,0.569193080691931,10000,FALSE
+"male","all diseases that pass","level 3","Otitis media",2,68,0.0209141067887912,0.979502049795021,0.979502049795021,10000,FALSE
+"male","all diseases that pass","level 3","Urinary diseases and male infertility",2,68,0.0468785606507434,0.956704329567043,0.979502049795021,10000,FALSE
+"male","without J86","level 1","Communicable, maternal, neonatal, and nutritional diseases",6,182,1.4991361556373,0.131386861313869,0.197080291970803,10000,FALSE
+"male","without J86","level 1","Injuries",15,173,1.12638782758391,0.255474452554745,0.255474452554745,10000,FALSE
+"male","without J86","level 1","Non-communicable diseases",167,21,-1.78308220882885,0.0778922107789221,0.197080291970803,10000,FALSE

@@ -10,6 +10,13 @@ if (!nzchar(Sys.getenv("ARDMR_CACHE_DIR"))) Sys.setenv(ARDMR_CACHE_DIR = "C:\\Us
 #Neale lab)
 effect_folders <- c(both = "panukb_outcome_snps/EUR", female = "neale_outcome_snps/female", male = "neale_outcome_snps/male")
 
+#folder of an MR-PheWAS run: this one, and the runs of the T2D-scaled and BMI-scaled instruments
+run_ids <- c(expression = "00000__e0b85", t2d = "00000__2a502", bmi = "00000__70314")
+run_folder <- function(group, set = "expression") {
+  exposure <- c(expression = "glp1r-expression", t2d = "0_revision_results/glp1r-t2d-path", bmi = "0_revision_results/glp1r-bmi-path")
+  file.path(Sys.getenv("ARDMR_CACHE_DIR"), "output", exposure[[set]], group, "EUR", run_ids[[set]])
+}
+
 #ardmr: from the source folder in ARDMR_SOURCE if this is set, otherwise the installed package (version in renv.lock)
 load_ardmr <- function() {
   source_dir <- Sys.getenv("ARDMR_SOURCE")

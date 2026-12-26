@@ -563,6 +563,17 @@
       "Author": "Gibran Hemani [aut, cre] (ORCID: <https://orcid.org/0000-0003-0920-1055>), Philip Haycock [aut] (ORCID: <https://orcid.org/0000-0001-5001-3350>), Jie Zheng [aut] (ORCID: <https://orcid.org/0000-0002-6623-6839>), Tom Gaunt [aut] (ORCID: <https://orcid.org/0000-0003-0924-3247>), Ben Elsworth [aut] (ORCID: <https://orcid.org/0000-0001-7328-4233>), Tom Palmer [aut] (ORCID: <https://orcid.org/0000-0003-4655-4511>)",
       "Maintainer": "Gibran Hemani <g.hemani@bristol.ac.uk>"
     },
+    "ardmr": {
+      "Package": "ardmr",
+      "Version": "0.1.0",
+      "Source": "GitHub",
+      "RemoteType": "github",
+      "RemoteHost": "api.github.com",
+      "RemoteUsername": "Robert-Henry-Campbell",
+      "RemoteRepo": "ARD-Mendelian-Randomization",
+      "RemoteRef": "0ba480c788f3386340c0e9c2a7d5a993de91f64f",
+      "RemoteSha": "0ba480c788f3386340c0e9c2a7d5a993de91f64f"
+    },
     "arrangements": {
       "Package": "arrangements",
       "Version": "1.1.9",

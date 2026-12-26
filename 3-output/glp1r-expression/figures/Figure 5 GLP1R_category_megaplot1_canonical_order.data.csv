@@ -1,0 +1,100 @@
+group,exposure,cause_level_2,n_total,n_significant_risk,n_significant_protective,n_null_not_significant,prop_significant_risk_pct,prop_significant_protective_pct,prop_null_not_significant_pct
+both,t2d,Skin and subcutaneous diseases,15,3,0,12,20,0,80
+both,t2d,Musculoskeletal disorders,27,2,1,24,7.40741,3.7037,88.8889
+both,t2d,Maternal and neonatal disorders,17,1,1,15,5.88235,5.88235,88.2353
+both,t2d,Cardiovascular diseases,28,1,1,26,3.57143,3.57143,92.8571
+both,t2d,Neoplasms,33,1,2,30,3.0303,6.06061,90.9091
+both,t2d,Other non-communicable diseases,32,0,1,31,0,3.125,96.875
+both,t2d,Digestive diseases,28,1,2,25,3.57143,7.14286,89.2857
+both,t2d,Neurological disorders,10,0,1,9,0,10,90
+both,t2d,Diabetes and kidney diseases,6,0,2,4,0,33.3333,66.6667
+both,t2d,Mental disorders,11,0,4,7,0,36.3636,63.6364
+both,t2d,Respiratory infections and tuberculosis,5,0,0,5,0,0,100
+both,t2d,Other infectious diseases,5,0,0,5,0,0,100
+both,t2d,Chronic respiratory diseases,8,0,0,8,0,0,100
+both,expression,Skin and subcutaneous diseases,6,1,0,5,16.6667,0,83.3333
+both,expression,Musculoskeletal disorders,11,1,0,10,9.09091,0,90.9091
+both,expression,Maternal and neonatal disorders,9,1,0,8,11.1111,0,88.8889
+both,expression,Cardiovascular diseases,15,1,0,14,6.66667,0,93.3333
+both,expression,Neoplasms,7,0,2,5,0,28.5714,71.4286
+both,expression,Other non-communicable diseases,19,0,3,16,0,15.7895,84.2105
+both,expression,Digestive diseases,15,0,1,14,0,6.66667,93.3333
+both,expression,Neurological disorders,6,0,0,6,0,0,100
+both,expression,Diabetes and kidney diseases,5,0,2,3,0,40,60
+both,expression,Mental disorders,0,0,0,0,0,0,0
+both,expression,Respiratory infections and tuberculosis,0,0,0,0,0,0,0
+both,expression,Other infectious diseases,0,0,0,0,0,0,0
+both,expression,Chronic respiratory diseases,0,0,0,0,0,0,0
+both,bmi,Skin and subcutaneous diseases,24,1,0,23,4.16667,0,95.8333
+both,bmi,Musculoskeletal disorders,43,2,1,40,4.65116,2.32558,93.0233
+both,bmi,Maternal and neonatal disorders,27,2,4,21,7.40741,14.8148,77.7778
+both,bmi,Cardiovascular diseases,44,1,1,42,2.27273,2.27273,95.4545
+both,bmi,Neoplasms,57,1,0,56,1.75439,0,98.2456
+both,bmi,Other non-communicable diseases,61,5,1,55,8.19672,1.63934,90.1639
+both,bmi,Digestive diseases,36,0,2,34,0,5.55556,94.4444
+both,bmi,Neurological disorders,24,1,0,23,4.16667,0,95.8333
+both,bmi,Diabetes and kidney diseases,11,0,2,9,0,18.1818,81.8182
+both,bmi,Mental disorders,16,0,1,15,0,6.25,93.75
+both,bmi,Respiratory infections and tuberculosis,7,0,0,7,0,0,100
+both,bmi,Other infectious diseases,10,0,1,9,0,10,90
+both,bmi,Chronic respiratory diseases,15,0,0,15,0,0,100
+female,t2d,Skin and subcutaneous diseases,11,2,0,9,18.1818,0,81.8182
+female,t2d,Musculoskeletal disorders,25,2,0,23,8,0,92
+female,t2d,Other non-communicable diseases,37,2,3,32,5.40541,8.10811,86.4865
+female,t2d,Maternal and neonatal disorders,25,0,1,24,0,4,96
+female,t2d,Digestive diseases,17,0,1,16,0,5.88235,94.1176
+female,t2d,Neoplasms,34,1,3,30,2.94118,8.82353,88.2353
+female,t2d,Cardiovascular diseases,20,1,3,16,5,15,80
+female,t2d,Chronic respiratory diseases,13,0,3,10,0,23.0769,76.9231
+female,t2d,Mental disorders,5,0,2,3,0,40,60
+female,t2d,Neurological disorders,10,0,0,10,0,0,100
+female,expression,Skin and subcutaneous diseases,13,1,0,12,7.69231,0,92.3077
+female,expression,Musculoskeletal disorders,23,1,0,22,4.34783,0,95.6522
+female,expression,Other non-communicable diseases,31,1,3,27,3.22581,9.67742,87.0968
+female,expression,Maternal and neonatal disorders,24,1,1,22,4.16667,4.16667,91.6667
+female,expression,Digestive diseases,18,0,1,17,0,5.55556,94.4444
+female,expression,Neoplasms,35,3,3,29,8.57143,8.57143,82.8571
+female,expression,Cardiovascular diseases,19,3,0,16,15.7895,0,84.2105
+female,expression,Chronic respiratory diseases,14,0,0,14,0,0,100
+female,expression,Mental disorders,4,0,0,4,0,0,100
+female,expression,Neurological disorders,11,0,0,11,0,0,100
+female,bmi,Skin and subcutaneous diseases,22,0,0,22,0,0,100
+female,bmi,Musculoskeletal disorders,39,1,2,36,2.5641,5.12821,92.3077
+female,bmi,Other non-communicable diseases,55,2,3,50,3.63636,5.45455,90.9091
+female,bmi,Maternal and neonatal disorders,37,1,1,35,2.7027,2.7027,94.5946
+female,bmi,Digestive diseases,33,1,0,32,3.0303,0,96.9697
+female,bmi,Neoplasms,59,1,2,56,1.69492,3.38983,94.9153
+female,bmi,Cardiovascular diseases,31,0,1,30,0,3.22581,96.7742
+female,bmi,Chronic respiratory diseases,18,0,1,17,0,5.55556,94.4444
+female,bmi,Mental disorders,7,0,0,7,0,0,100
+female,bmi,Neurological disorders,16,0,0,16,0,0,100
+male,t2d,Unintentional injuries,21,1,0,20,4.7619,0,95.2381
+male,t2d,Neoplasms,32,1,0,31,3.125,0,96.875
+male,t2d,Musculoskeletal disorders,21,1,2,18,4.7619,9.52381,85.7143
+male,t2d,Digestive diseases,18,0,1,17,0,5.55556,94.4444
+male,t2d,Skin and subcutaneous diseases,10,0,1,9,0,10,90
+male,t2d,Other non-communicable diseases,18,0,0,18,0,0,100
+male,t2d,Neurological disorders,9,0,0,9,0,0,100
+male,t2d,Diabetes and kidney diseases,6,0,0,6,0,0,100
+male,t2d,Chronic respiratory diseases,13,0,0,13,0,0,100
+male,t2d,Cardiovascular diseases,23,0,0,23,0,0,100
+male,expression,Unintentional injuries,15,2,0,13,13.3333,0,86.6667
+male,expression,Neoplasms,34,0,5,29,0,14.7059,85.2941
+male,expression,Musculoskeletal disorders,26,2,0,24,7.69231,0,92.3077
+male,expression,Digestive diseases,22,0,0,22,0,0,100
+male,expression,Skin and subcutaneous diseases,13,0,1,12,0,7.69231,92.3077
+male,expression,Other non-communicable diseases,12,1,0,11,8.33333,0,91.6667
+male,expression,Neurological disorders,11,1,0,10,9.09091,0,90.9091
+male,expression,Diabetes and kidney diseases,5,0,1,4,0,20,80
+male,expression,Chronic respiratory diseases,12,0,0,12,0,0,100
+male,expression,Cardiovascular diseases,26,0,0,26,0,0,100
+male,bmi,Unintentional injuries,25,0,0,25,0,0,100
+male,bmi,Neoplasms,51,0,0,51,0,0,100
+male,bmi,Musculoskeletal disorders,39,0,1,38,0,2.5641,97.4359
+male,bmi,Digestive diseases,37,1,1,35,2.7027,2.7027,94.5946
+male,bmi,Skin and subcutaneous diseases,21,1,0,20,4.7619,0,95.2381
+male,bmi,Other non-communicable diseases,26,2,0,24,7.69231,0,92.3077
+male,bmi,Neurological disorders,15,1,2,12,6.66667,13.3333,80
+male,bmi,Diabetes and kidney diseases,9,0,0,9,0,0,100
+male,bmi,Chronic respiratory diseases,19,0,0,19,0,0,100
+male,bmi,Cardiovascular diseases,39,0,0,39,0,0,100

@@ -1,0 +1,103 @@
+{
+  "run_hash": "00000__e0b85",
+  "started_at": "2026-12-26T02:35:21+0000",
+  "exposure": "GLP1R Expression",
+  "exposure_units": "SD Gene Expression",
+  "ancestry": "EUR",
+  "sex": "female",
+  "n_ivs": 3,
+  "iv_hash": "00000",
+  "coloc_source_mode": "snps_vcf",
+  "exposure_id": null,
+  "exposure_sumstats": "glp1r_expression.vcf.gz",
+  "sensitivity_enabled": ["egger_intercept", "egger_slope_agreement", "weighted_median", "weighted_mode", "steiger_direction", "leave_one_out", "ivw_Q", "ivw_I2", "coloc"],
+  "sensitivity_pass_min": 6,
+  "clump_opts": {
+    "already_clumped": false,
+    "already_p_filtered": false,
+    "p_backoff": [5e-08, 1e-06],
+    "r2": 0.1,
+    "kb": 1000,
+    "f_threshold": 10,
+    "maf_min": 0.05,
+    "drop_palindromic": true
+  },
+  "clump_opts_resolved": {
+    "p_backoff": [5e-08, 1e-06],
+    "r2": 0.1,
+    "kb": 1000,
+    "f_threshold": 10,
+    "maf_min": 0.05,
+    "info_min": null,
+    "drop_indels": true,
+    "drop_palindromic": true,
+    "already_clumped": false,
+    "already_p_filtered": false,
+    "preprocess": true
+  },
+  "preprocessing_steps": [
+    {
+      "step": "p_threshold",
+      "n_in": 176,
+      "n_out": 134,
+      "value": 5e-08
+    },
+    {
+      "step": "rsid_validate",
+      "n_in": 134,
+      "n_out": 134,
+      "n_invalid": 0,
+      "n_duplicates": 0
+    },
+    {
+      "step": "drop_indels",
+      "n_in": 134,
+      "n_out": 134
+    },
+    {
+      "step": "maf",
+      "n_in": 134,
+      "n_out": 133,
+      "value": 0.05
+    },
+    {
+      "step": "info",
+      "n_in": 133,
+      "n_out": 133,
+      "value": "NA",
+      "skipped_reason": "info_min not set"
+    },
+    {
+      "step": "palindromic",
+      "n_in": 133,
+      "n_out": 113,
+      "dropped": true,
+      "n_dropped": 20
+    },
+    {
+      "step": "clump",
+      "n_in": 113,
+      "n_out": 3,
+      "r2": 0.1,
+      "kb": 1000
+    },
+    {
+      "step": "f_stat",
+      "n_in": 3,
+      "n_out": 3,
+      "value": 10
+    }
+  ],
+  "coloc": {
+    "window_kb": 500,
+    "priors": {
+      "p1": 0.0001,
+      "p2": 0.0001,
+      "p12": 1e-05
+    },
+    "skip_mhc": true
+  },
+  "multiple_testing_correction": "BH",
+  "force_refresh": false,
+  "genome_build": "GRCh37"
+}
