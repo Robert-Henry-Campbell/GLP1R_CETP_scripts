@@ -1,0 +1,6 @@
+group,SNP,chr,pos,effect_allele,other_allele,eaf,beta,se,p,F,exposure,source
+both,rs247616,16,56989590,T,C,0.333,-0.321,0.015,3.98e-100,457.96,"CETP concentration in blood, SD","Blauw et al. 2018, doi 10.1161/CIRCGEN.117.002034"
+both,rs12720922,16,57000885,A,G,0.168,0.348,0.019,3.48e-74,335.47,"CETP concentration in blood, SD","Blauw et al. 2018, doi 10.1161/CIRCGEN.117.002034"
+both,rs1968905,16,57010948,G,T,0.824,0.117,0.02,4.12e-09,34.22,"CETP concentration in blood, SD","Blauw et al. 2018, doi 10.1161/CIRCGEN.117.002034"
+female,rs247617,16,56990716,A,C,0.318064,-0.24018,0.1047,0.0217957,5.26,"CETP expression in adipose tissue, SD","Kanoni et al. 2022, doi 10.1186/s13059-022-02837-1"
+male,rs247617,16,56990716,A,C,0.318064,-0.391584,0.1043,0.000173827,14.09,"CETP expression in adipose tissue, SD","Kanoni et al. 2022, doi 10.1186/s13059-022-02837-1"
