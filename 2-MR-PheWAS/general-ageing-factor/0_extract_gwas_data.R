@@ -45,7 +45,7 @@ if (file.exists(eqtlgen_file)) {
 } else cat("eQTLGen: skipped\n")
 eqtlgen <- read.csv(file.path(data_dir, "eqtlgen_glp1r.csv.gz"))
 
-####1000 Genomes: allele frequencies and linkage disequilibrium
+####1000 Genomes: linkage disequilibrium, for polymorphic variants that are also in eQTLGen
 if (file.exists(paste0(ld_reference, ".bed"))) {
   people <- length(readLines(paste0(ld_reference, ".fam")))
   bim <- data.table::fread(paste0(ld_reference, ".bim"), header = FALSE, select = c(1, 2, 4, 5, 6), data.table = FALSE,
