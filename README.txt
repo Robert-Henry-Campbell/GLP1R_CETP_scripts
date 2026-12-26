@@ -40,3 +40,13 @@ source("2-MR-PheWAS/run_colocalization_and_ageing_factor.R")
 ###
 
 This needs no token and downloads only R packages. The data taken from the MR-PheWAS runs and the GWAS files are in the data folders of 2-MR-PheWAS/colocalization and 2-MR-PheWAS/general-ageing-factor; the scripts named 0_ show how they were extracted. Tables, figures with their legends and plotted values, methods.md and results.md are in /3-output/colocalization and /3-output/general-ageing-factor. A colocalization test passes if H4 > H3.
+
+To run the replication of the effect of GLP1R expression on polyarthrosis in the Million Veteran Program:
+
+R:
+###
+source("2-MR-PheWAS/mvp-replication/1_mr.R")
+source("2-MR-PheWAS/mvp-replication/2_figure.R")
+###
+
+This needs no token and no downloads. The data folder of 2-MR-PheWAS/mvp-replication holds two GWAS of the Million Veteran Program (GWAS Catalog GCST90479027 and GCST90476254, European ancestry) for chromosome 6, 38 to 40 Mb, GRCh37. The estimates, the figure with its legend and plotted values, methods.md and results.md are in /3-output/mvp-replication.
